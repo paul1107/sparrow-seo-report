@@ -1,0 +1,2405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sparrow Carers — Website Audit & SEO Strategy | Black And White Boy</title>
+  <meta name="description" content="Comprehensive website audit and SEO strategy for Sparrow Self-Employed Carers. Prepared by Paul Clarke, Black And White Boy.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="report-header">
+  <h1>Sparrow Self-Employed Carers<br>Website Audit &amp; SEO Strategy</h1>
+  <div class="meta">
+    <span><strong>Prepared for</strong> Tom Maskell</span>
+    <span><strong>Prepared by</strong> Paul Clarke</span>
+    <span><strong>Date</strong> February 2026</span>
+    <span><strong>Scope</strong> Pre-launch audit, keyword mapping, 6-month SEO strategy</span>
+  </div>
+</div>
+<div class="toc"><h2>Contents</h2>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#executive-summary" id="toc-executive-summary">1. Executive Summary</a></li>
+<li><a href="#current-site-structure" id="toc-current-site-structure">2. Current Site Structure</a></li>
+<li><a href="#page-by-page-audit-keyword-mapping" id="toc-page-by-page-audit-keyword-mapping">3. Page-by-Page Audit &amp; Keyword Mapping</a></li>
+<li><a href="#template-page-assessment" id="toc-template-page-assessment">4. Template Page Assessment</a></li>
+<li><a href="#missing-pages-content-gap-analysis" id="toc-missing-pages-content-gap-analysis">5. Missing Pages — Content Gap Analysis</a></li>
+<li><a href="#six-month-seo-strategy" id="toc-six-month-seo-strategy">6. Six-Month SEO Strategy</a></li>
+<li><a href="#technical-issues-summary" id="toc-technical-issues-summary">7. Technical Issues Summary</a></li>
+<li><a href="#what-you-can-do-vs-what-ill-handle" id="toc-what-you-can-do-vs-what-ill-handle">8. What You Can Do vs What I’ll Handle</a></li>
+<li><a href="#key-findings-from-keyword-research-summary" id="toc-key-findings-from-keyword-research-summary">9. Key Findings from Keyword Research (Summary)</a></li>
+<li><a href="#competitor-analysis" id="toc-competitor-analysis">10. Competitor Analysis</a></li>
+<li><a href="#appendix-existing-page-titles-meta-descriptions-current-vs-recommended" id="toc-appendix-existing-page-titles-meta-descriptions-current-vs-recommended">Appendix: Existing Page Titles &amp; Meta Descriptions — Current vs Recommended</a></li>
+</ul>
+</nav>
+</div>
+<h2 id="executive-summary"><span class="section-num">1</span> Executive Summary</h2>
+<p>Sparrow’s new WordPress site has solid foundations — good content depth on key pages, a clear two-sided proposition (clients and carers), and a sensible template approach for scaling location and service pages. The existing Wix site (sparrowcarers.co.uk) already holds a Google featured snippet for “self employed carers near me” and sits on page 2 for “self employed carer” (390 searches/month) — genuine competitive assets that the new site must protect during migration.</p>
+<p><strong>What’s working:</strong></p>
+<ul>
+<li>Strong content depth on the Become a Carer page (2,726 words) and FAQs (3,066 words)</li>
+<li>The Find Care page has a practical three-step process with 2,182 words</li>
+<li>Good use of webp image format across most of the site</li>
+<li>Template approach for location, care-type and carer-job pages is the right strategy</li>
+<li>Readability scores are consistently “Fairly Easy” (76–80 Flesch) — appropriate for the audience</li>
+<li>The existing site holds a Google featured snippet for “self employed carers near me” — a high-intent keyword driving the majority of current organic traffic</li>
+</ul>
+<p><strong>What needs fixing before launch:</strong></p>
+<ul>
+<li>Page titles are too short and miss target keywords on nearly every page</li>
+<li>Multiple pages have duplicate H1 tags — confusing for Google</li>
+<li>24 pages returned connection timeouts during the crawl (server config or unfinished pages)</li>
+<li>One 3.9MB uncompressed image; blog thumbnails still in PNG format</li>
+<li>No clear keyword-to-page mapping — pages compete with each other or target nothing specific</li>
+<li>Template pages need restructuring to serve both SEO and user intent effectively</li>
+</ul>
+<p><strong>The biggest opportunity:</strong> Newcastle is the region’s primary search hub (~2,300 measurable monthly searches for care keywords). No locally-owned provider ranks across more than 2–3 of the top 12 local searches. Sparrow’s local knowledge, real carer profiles, and two-sided model give it a structural advantage over the national franchises (Helping Hands, Home Instead) that dominate with thin, programmatic location pages.</p>
+<h3 id="current-organic-baseline-existing-wix-site">Current Organic Baseline (Existing Wix Site)</h3>
+<p><em>Source: Semrush Organic Rankings report for sparrowcarers.co.uk, 23 February 2026.</em></p>
+<p>The existing site provides a small but meaningful organic footprint to build from:</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Organic keywords (UK)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Estimated organic traffic</td>
+<td>~6 visits/month</td>
+</tr>
+<tr>
+<td>Traffic cost equivalent</td>
+<td>$20/month</td>
+</tr>
+<tr>
+<td>Branded search traffic</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Pages with organic visibility</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Organic competitors identified</td>
+<td>34</td>
+</tr>
+</tbody>
+</table>
+<h4 id="ahrefs-baseline-february-2026">Ahrefs Baseline (February 2026)</h4>
+<p><em>Source: Ahrefs Site Explorer for sparrowcarers.co.uk, February 2026.</em></p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain Rating (DR)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>URL Rating (UR)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Organic keywords</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Estimated organic traffic</td>
+<td>~10 visits/month</td>
+</tr>
+<tr>
+<td>Traffic value</td>
+<td>$16/month</td>
+</tr>
+<tr>
+<td>Backlinks</td>
+<td>26 (from 21 referring domains)</td>
+</tr>
+<tr>
+<td>Referring domains (all-time peak)</td>
+<td>59 → 21 current (lost 38)</td>
+</tr>
+<tr>
+<td>AI citations</td>
+<td>0 (across all platforms)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ahrefs-specific insights not captured by Semrush:</strong></p>
+<ul>
+<li><strong>Backlink profile is extremely weak.</strong> DR 0 means Sparrow has effectively zero domain authority. All 26 backlinks come from domains with UR &lt; 10 — there isn’t a single authority link in the profile. The referring domain count has declined from an all-time high of 59 to 21, losing 5 in the last month alone.</li>
+<li><strong>Crawl health is concerning.</strong> Of 19 pages crawled by Ahrefs, only 9 returned 200 OK (47%). One page returns 404, and 7 pages return other 4XX errors (36.8% error rate). This aligns with the 24 timeout pages found in our Screaming Frog crawl.</li>
+<li><strong>Historical decline is clear.</strong> Organic keyword positions peaked at approximately 60 around August 2024, then declined sharply to approximately 15 by February 2026. This suggests the Wix site is losing ground, making the WordPress migration more urgent.</li>
+<li><strong>Zero AI citations.</strong> Sparrow is not cited by any AI platform — Google AI Overview, ChatGPT, Perplexity, Gemini, or Copilot. This is unsurprising given the low authority but represents a gap to close as AI-powered search grows.</li>
+<li><strong>Keyword intent breakdown:</strong> 1 commercial keyword (driving ~7 traffic), 1 local keyword (~7 traffic), and 4 informational keywords (~9 traffic combined).</li>
+</ul>
+<p><strong>Cross-source validation:</strong> All three tools tell the same story — Sparrow has a minimal but real organic footprint built almost entirely on the “self employed carers” keyword cluster. Semrush reports 10 keywords and ~6 traffic; Ahrefs reports 4 keywords and ~10 traffic; DataForSEO reports 23 keywords and ~29 traffic. The differences reflect different crawl methodologies and databases, but the direction is consistent. DataForSEO’s broader view reveals two additional findings: Sparrow ranks #9 for “independent carer” (320/mo) — a page 1 position that must be protected during migration — and has improved to #2 for “self employed carers near me” in live SERP data. Both confirm this is a site with genuine rankings but almost no authority behind them.</p>
+<p><strong>Current keyword rankings:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Keyword</th>
+<th style="text-align: center;">Position</th>
+<th>SERP Feature</th>
+<th style="text-align: center;">Volume</th>
+<th style="text-align: center;">Traffic Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>self employed carers near me</td>
+<td style="text-align: center;">3</td>
+<td>Featured Snippet</td>
+<td style="text-align: center;">140/mo</td>
+<td style="text-align: center;">~83%</td>
+</tr>
+<tr>
+<td>self employed carer</td>
+<td style="text-align: center;">12</td>
+<td>—</td>
+<td style="text-align: center;">390/mo</td>
+<td style="text-align: center;">~17%</td>
+</tr>
+<tr>
+<td>self employed carers</td>
+<td style="text-align: center;">12</td>
+<td>—</td>
+<td style="text-align: center;">170/mo</td>
+<td style="text-align: center;">&lt;1%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What this tells us:</strong></p>
+<ol type="1">
+<li><strong>The featured snippet is a real asset.</strong> “Self employed carers near me” at position 3 with a featured snippet is driving virtually all of Sparrow’s current organic traffic. This must be preserved during the site migration — the new site’s homepage and Find Care page need to maintain or improve on this ranking.</li>
+<li><strong>Two keywords are in striking distance of page 1.</strong> “Self employed carer” (390/mo) and “self employed carers” (170/mo) both sit at position 12. Moving these onto page 1 would roughly triple Sparrow’s organic traffic without any new content — just on-page optimisation of existing pages.</li>
+<li><strong>Zero branded traffic confirms the brand-building need.</strong> Nobody is searching for “Sparrow Carers” yet. The About page, case studies, Google Business Profile, and directory listings all serve a brand-awareness function alongside their SEO role.</li>
+<li><strong>Only 4 of 32+ pages have any organic visibility.</strong> This reinforces the finding that most pages either timed out, aren’t indexed, or aren’t targeting any keywords. The content build in Phase 2 addresses this directly.</li>
+<li><strong>34 competitors but minimal keyword overlap.</strong> No competitor shares more than 2 keywords with Sparrow. This reflects how narrow the current site’s keyword footprint is — and how much room there is to expand.</li>
+<li><strong>The backlink profile is a critical weakness.</strong> Ahrefs confirms DR 0 with all 26 backlinks from UR &lt; 10 domains. Referring domains have declined from 59 to 21 — the site is losing links faster than gaining them. The Phase 3 link building strategy (directory listings, local outreach, care sector partnerships) addresses this directly.</li>
+</ol>
+<p><strong>SERP feature landscape:</strong> AI Overviews are appearing for 10 of Sparrow’s tracked keywords but none currently link to the domain. FAQ rich results appear for 1 keyword. Local Pack visibility exists for 1 keyword. Implementing FAQ Schema (Section 6, Phase 1) and building location pages with LocalBusiness Schema will directly address these gaps.</p>
+<p><strong>Competitive positioning:</strong> Sparrow sits in the bottom-left of Semrush’s competitive positioning map — fewest keywords and lowest traffic among its identified competitors. The closest organic competitors are athomecaregroup.co.uk, nacas.org.uk, friendshelpingathome.co.uk, gladys.care, and carematch.com. Notably, the national franchises (Helping Hands, Home Instead, Bluebird Care) don’t appear as direct organic competitors at this scale — they operate in a different keyword universe. This will change as Sparrow builds location and care-type pages.</p>
+<hr />
+<h2 id="current-site-structure"><span class="section-num">2</span> Current Site Structure</h2>
+<h3 id="pages-that-loaded-successfully-8-pages">Pages That Loaded Successfully (8 pages)</h3>
+<table>
+<colgroup>
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 31%" />
+<col style="width: 31%" />
+</colgroup>
+<thead>
+<tr>
+<th>Page</th>
+<th>URL Slug</th>
+<th style="text-align: center;">Words</th>
+<th style="text-align: center;">Crawl Depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage</td>
+<td><code>/</code></td>
+<td style="text-align: center;">923</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td>Find Care</td>
+<td><code>/find-care/</code></td>
+<td style="text-align: center;">2,182</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td>Become a Carer</td>
+<td><code>/become-a-carer/</code></td>
+<td style="text-align: center;">2,726</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td>About Us</td>
+<td><code>/about-us/</code></td>
+<td style="text-align: center;">682</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td>FAQs</td>
+<td><code>/faqs/</code></td>
+<td style="text-align: center;">3,066</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td><code>/blog/</code></td>
+<td style="text-align: center;">156</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td>Choosing Your Carer</td>
+<td><code>/choosing-your-carer/</code></td>
+<td style="text-align: center;">916</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td>How Do Sparrow Choose Their Carers?</td>
+<td><code>/how-do-sparrow-choose-their-carers/</code></td>
+<td style="text-align: center;">878</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="pages-that-timed-out-24-pages-unreachable-during-crawl">Pages That Timed Out (24 pages — unreachable during crawl)</h3>
+<p><strong>Content pages:</strong></p>
+<ul>
+<li><code>/how-much-does-home-care-cost-in-northumberland/</code></li>
+<li><code>/working-with-your-carer/</code></li>
+<li><code>/what-is-an-introductory-agency/</code></li>
+<li><code>/partnerships/</code></li>
+<li><code>/how-sparrows-network-of-carers-can-support-you/</code></li>
+<li><code>/is-self-employed-care-right-for-me/</code></li>
+<li><code>/thinking-about-becoming-a-self-employed-carer/</code></li>
+<li><code>/why-we-started-sparrow/</code></li>
+</ul>
+<p><strong>Case studies (3 client, 3 carer):</strong></p>
+<ul>
+<li><code>/case-study-jacky-brown-and-family/</code></li>
+<li><code>/case-study-jim-and-ann-darlington/</code></li>
+<li><code>/case-study-anonymous-client/</code></li>
+<li><code>/wendy-b-carer-case-study/</code></li>
+<li><code>/sam-s-carer-case-study/</code></li>
+<li><code>/alice-s-carer-case-study/</code></li>
+</ul>
+<p><strong>Utility pages:</strong></p>
+<ul>
+<li><code>/contact-us/</code></li>
+<li><code>/terms-and-conditions/</code></li>
+<li><code>/privacy-policy/</code></li>
+</ul>
+<p><strong>Blog infrastructure:</strong></p>
+<ul>
+<li><code>/blog/page/2/</code></li>
+<li>5 category pages (<code>/category/finding-care/</code>, <code>/category/becoming-a-carer/</code>, etc.)</li>
+<li><code>/?p=620</code> (draft/unpublished post)</li>
+</ul>
+<h3 id="template-pages-not-in-crawl-likely-not-linked-from-navigation">Template Pages (not in crawl — likely not linked from navigation)</h3>
+<p>Tom shared three template types: - <code>/care-job-hexham/</code> — Title: “Carer Job Opportunities in Hexham” - <code>/type-of-care-dementia/</code> — Title: “Dementia Care in Northumberland, Tyneside &amp; Cumbria” - <code>/self-employed-carers-wylam/</code> — Title: “Self Employed Carers in Wylam”</p>
+<h3 id="observation-on-site-architecture">Observation on Site Architecture</h3>
+<p>The site currently has <strong>two distinct audience paths</strong> but they’re not clearly separated:</p>
+<ol type="1">
+<li><strong>Client path:</strong> Homepage → Find Care → Choosing Your Carer → (contact/enquiry)</li>
+<li><strong>Carer path:</strong> Homepage → Become a Carer → (case studies, blog posts about being self-employed)</li>
+</ol>
+<p>This is good instinct but the execution needs tightening. Several pages serve both audiences without being clear about which one they’re primarily for.</p>
+<h3 id="recommended-url-structure">Recommended URL Structure</h3>
+<p>The developer’s current template URLs (<code>/self-employed-carers-wylam/</code>, <code>/care-job-hexham/</code>, <code>/type-of-care-dementia/</code>) are flat and keyword-prefixed. Before the site goes live, we recommend restructuring to a parent-directory model with selective county nesting, based on how Sparrow’s geography actually works.</p>
+<p><strong>What the top-ranking competitors use:</strong></p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 35%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Competitor</th>
+<th style="text-align: center;">Ranks In</th>
+<th>URL Pattern</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Helping Hands</strong></td>
+<td style="text-align: center;">8/12 local searches</td>
+<td><code>/our-locations/[city]/[service]/</code></td>
+<td><code>/our-locations/durham/respite-care/</code></td>
+</tr>
+<tr>
+<td><strong>Home Instead</strong></td>
+<td style="text-align: center;">6/12</td>
+<td><code>/[location]/</code></td>
+<td><code>/newcastle/</code></td>
+</tr>
+<tr>
+<td><strong>Bluebird Care</strong></td>
+<td style="text-align: center;">5/12</td>
+<td><code>/[location]/[page-type]/</code></td>
+<td><code>/newcastle/about-us/dementia-care/</code></td>
+</tr>
+<tr>
+<td><strong>Trinity Homecare</strong></td>
+<td style="text-align: center;">Best Northumberland footprint</td>
+<td><code>/areas-we-cover/home-care-[county]/[town]/</code></td>
+<td><code>/areas-we-cover/home-care-bedfordshire/bedford/</code></td>
+</tr>
+<tr>
+<td><strong>Elder</strong></td>
+<td style="text-align: center;">4/12</td>
+<td><code>/our-locations/[region]/[county]/[town]/</code></td>
+<td><code>/our-locations/east-midlands/derbyshire/alfreton/</code></td>
+</tr>
+</tbody>
+</table>
+<p>There is no single winning structure — all five rank. The decision should be based on Sparrow’s specific geography and scalability needs.</p>
+<p><strong>The geographic problem:</strong> Newcastle is a separate local authority — it isn’t in Northumberland. Durham is both a city and a county. Carlisle sits within Cumberland (formerly Cumbria). A pure county/town hierarchy forces Newcastle into an awkward parent that doesn’t match how anyone thinks about it.</p>
+<p><strong>Our recommended structure — county nesting where it fits, standalone where it doesn’t:</strong></p>
+<pre><code>CLIENT-FACING LOCATION PAGES
+/areas/                                    → &quot;Areas We Cover&quot; hub page
+/areas/northumberland/                     → Northumberland county page
+/areas/northumberland/hexham/              → Town page (under county)
+/areas/northumberland/morpeth/             → Town page (under county)
+/areas/northumberland/ponteland/           → Town page (under county)
+/areas/northumberland/blyth-ashington/     → Combined page (under county)
+/areas/northumberland/tyne-valley/         → Catchment page: Prudhoe, Stocksfield, Wylam
+/areas/newcastle/                          → Standalone (separate local authority)
+/areas/newcastle/north-shields-whitley-bay/ → Combined coastal Tyneside
+/areas/durham/                             → Standalone (city + county)
+/areas/carlisle/                           → Standalone (hub for Cumbria)
+
+CARE TYPE PAGES
+/types-of-care/dementia/                   → Dementia care
+/types-of-care/live-in/                    → Live-in care
+/types-of-care/elderly-personal-care/      → Personal care
+/types-of-care/respite/                    → Respite care
+/types-of-care/companionship/              → Companionship
+/types-of-care/night-care/                 → Night care
+
+CARER RECRUITMENT PAGES
+/carer-jobs/                               → Main recruitment hub
+/carer-jobs/newcastle/                     → Newcastle carer jobs
+/carer-jobs/northumberland/                → Northumberland carer jobs</code></pre>
+<p><strong>Why this works for Sparrow:</strong></p>
+<ol type="1">
+<li><strong>Reflects the business reality.</strong> Sparrow is a Hexham-based business operating across Northumberland, with expansion into Newcastle, Durham and Cumbria. The hierarchy mirrors that — Northumberland towns nest under their county; the expansion markets stand alone.</li>
+<li><strong>Newcastle gets the prominence it deserves.</strong> At ~2,300 searches/month, it’s the biggest market. It sits at <code>/areas/newcastle/</code> — clean, short, high authority.</li>
+<li><strong>Scalable.</strong> Adding Alnwick is <code>/areas/northumberland/alnwick/</code>. Adding Penrith is <code>/areas/carlisle/penrith/</code> or <code>/areas/penrith/</code>. No restructuring needed.</li>
+<li><strong>Three content silos are clearly separated.</strong> <code>/areas/</code> for clients finding care by location, <code>/types-of-care/</code> for clients finding care by need, <code>/carer-jobs/</code> for carers seeking work. Google can see the topical clusters.</li>
+<li><strong>Breadcrumbs work naturally.</strong> Home &gt; Areas &gt; Northumberland &gt; Hexham. Home &gt; Types of Care &gt; Dementia. Home &gt; Carer Jobs &gt; Newcastle.</li>
+<li><strong>No keyword locked into the URL.</strong> <code>/areas/hexham/</code> can target “home care Hexham”, “carers Hexham”, or “independent carers Hexham” — whatever data shows works best.</li>
+</ol>
+<p><strong>Action required:</strong> Discuss with the developer before handover. Restructuring from <code>/self-employed-carers-wylam/</code> to <code>/areas/northumberland/wylam/</code> is straightforward on a staging site. After launch with the production domain, any URL change requires 301 redirects.</p>
+<hr />
+<h2 id="page-by-page-audit-keyword-mapping"><span class="section-num">3</span> Page-by-Page Audit &amp; Keyword Mapping</h2>
+<h3 id="homepage">Homepage <code>/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“Sparrow Self-Employed Carers” (28 chars)</td>
+<td>Too short. No location. No service descriptor.</td>
+</tr>
+<tr>
+<td><strong>Meta Description</strong></td>
+<td>“Outstanding independent carers in Northumberland, Tyneside and Cumbria” (70 chars)</td>
+<td>Too short (aim for 140-155). Misses key selling points.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“Outstanding independent carers in Northumberland, Tyneside and Cumbria”</td>
+<td>Good — includes brand positioning and geography.</td>
+</tr>
+<tr>
+<td><strong>H2s</strong></td>
+<td>“At Sparrow, we only work with outstanding carers.” / “How does finding care with Sparrow work?”</td>
+<td>Decent but H2s could include keyword variations.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> <code>independent carers</code> (1,300/mo national, comp 0.26) <strong>Secondary keywords:</strong> <code>self employed carers</code> (590/mo), <code>private carers near me</code> (1,600/mo — served via Google Business Profile)</p>
+<p><strong>Recommended title:</strong> “Independent Carers in Northumberland, Tyneside &amp; Cumbria | Sparrow Self-Employed Carers” <strong>Recommended meta:</strong> “Find outstanding independent carers across Northumberland, Tyneside and Cumbria. Sparrow connects families with vetted, self-employed carers for personalised home care. Browse carers or call us today.”</p>
+<p><strong>Content notes:</strong></p>
+<ul>
+<li>923 words is adequate for a homepage</li>
+<li>The H1 is strong — keep it</li>
+<li>Ensure the page clearly communicates Sparrow’s unique model (introductory agency, not an employer) within the first paragraph</li>
+</ul>
+<hr />
+<h3 id="find-care-find-care">Find Care <code>/find-care/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“Find your ideal Sparrow carer” (29 chars)</td>
+<td>Too short. No location keywords.</td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“There are three ways to find your ideal carer with Sparrow, submit a care enquiry, browse our list of carers or call us.” (120 chars)</td>
+<td>Functional but keyword-thin.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“Find your ideal carer”</td>
+<td>Generic. No location or service keywords.</td>
+</tr>
+<tr>
+<td><strong>H2s</strong></td>
+<td>“How does finding care with Sparrow work?” / “Search for carers near you”</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> <code>home care newcastle</code> (720/mo, comp 0.56) OR <code>private carers near me</code> (1,600/mo national) <strong>Secondary keywords:</strong> <code>carers newcastle</code> (720/mo), <code>care agencies in newcastle</code> (390/mo)</p>
+<p><strong>The problem:</strong> This page is trying to be a functional “search/browse carers” tool AND an SEO landing page. It can’t do both well. The functional page should exist, but it shouldn’t be the primary SEO landing page for “home care Newcastle” or location keywords.</p>
+<p><strong>Recommendation:</strong> Keep this as the functional “find a carer” tool page. Create separate location landing pages (see Section 5) that target geographic keywords and link TO this page as the conversion step.</p>
+<p><strong>Recommended title:</strong> “Find a Self-Employed Carer Near You | Sparrow Carers” <strong>Recommended meta:</strong> “Browse Sparrow’s network of outstanding self-employed carers across Northumberland, Tyneside and Cumbria. Submit a care enquiry, search by location, or call us to find your ideal carer.”</p>
+<hr />
+<h3 id="become-a-carer-become-a-carer">Become a Carer <code>/become-a-carer/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“Become a Sparrow Self Employed Carer” (36 chars)</td>
+<td>Short. Could include location.</td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“Becoming a self-employed carer across Northumberland, Tyneside &amp; Cumbria with Sparrow means having the freedom…” (172 chars)</td>
+<td><strong>Too long</strong> — will be truncated at ~155 chars.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“Outstanding Carers Wanted in Northumberland, Tyneside &amp; Cumbria”</td>
+<td>Good — includes geography.</td>
+</tr>
+<tr>
+<td><strong>H2s</strong></td>
+<td>“About Sparrow Self-Employed Carers” / “Is Being a Self-Employed Carer Right for Me?”</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> <code>self employed carer jobs</code> (320/mo, comp 0.35) <strong>Secondary keywords:</strong> <code>private carer jobs near me</code> (5,400/mo national — Sparrow’s strongest recruitment keyword), <code>how to become a private carer</code> (210/mo)</p>
+<p><strong>Recommended title:</strong> “Self-Employed Carer Jobs in Northumberland &amp; Tyneside | Sparrow Carers” <strong>Recommended meta:</strong> “Join Sparrow’s network of self-employed carers across Northumberland, Tyneside and Cumbria. Set your own rates, choose your clients, and get the support you need. Apply today.”</p>
+<p><strong>Content notes:</strong></p>
+<ul>
+<li>2,726 words is excellent depth — this is the strongest content page on the site</li>
+<li>The H2 “Is Being a Self-Employed Carer Right for Me?” is a smart angle that matches real search intent</li>
+<li>Ensure the page includes practical details: typical rates, areas covered, what support Sparrow provides, DBS/insurance requirements — these match the “how to become a private carer” search intent</li>
+</ul>
+<hr />
+<h3 id="about-us-about-us">About Us <code>/about-us/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“About Sparrow Carers in Northumberland” (38 chars)</td>
+<td>Acceptable.</td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“Find out more about Anna and Tom who started Sparrow Carers because they believe care works best when you’re free to choose…” (154 chars)</td>
+<td>Good length and personal.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“Introducing Sparrow”</td>
+<td><strong>Weak.</strong> Generic, no keywords.</td>
+</tr>
+<tr>
+<td><strong>H1-2</strong></td>
+<td>“Looking for an outstanding independent carer in Northumberland, Tyneside or Cumbria?”</td>
+<td><strong>Two H1 tags — must fix.</strong></td>
+</tr>
+<tr>
+<td><strong>H2s</strong></td>
+<td>“Why are you called Sparrow?” / “How Sparrow works”</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> This page shouldn’t target a commercial keyword. Its job is to build trust and E-E-A-T (Experience, Expertise, Authority, Trust).</p>
+<p><strong>Issues to fix:</strong></p>
+<ul>
+<li><strong>Remove the second H1.</strong> Change “Looking for an outstanding independent carer…” to an H2.</li>
+<li><strong>Strengthen the first H1.</strong> Something like “About Sparrow — Independent Home Care in Northumberland” keeps the keyword signal while being natural.</li>
+<li>682 words is light for an About page that needs to build trust. Consider adding: how many carers in the network, how many families served, founding story detail, your CQC status or regulatory position.</li>
+</ul>
+<hr />
+<h3 id="faqs-faqs">FAQs <code>/faqs/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“Frequently Asked Questions” (26 chars)</td>
+<td><strong>Generic.</strong> No brand, no topic context.</td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“Find our most common questions asked by clients and carers” (58 chars)</td>
+<td><strong>Too short.</strong></td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“FAQs for Clients”</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>H1-2</strong></td>
+<td>“FAQs for Carers”</td>
+<td><strong>Two H1 tags — must fix.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> This page can target long-tail FAQ queries across both audiences. It’s a natural FAQ Schema candidate.</p>
+<p><strong>Recommended title:</strong> “FAQs — Independent Home Care &amp; Self-Employed Carers | Sparrow” <strong>Recommended meta:</strong> “Answers to common questions about finding independent home care in Northumberland, Tyneside and Cumbria. Also covers FAQs for self-employed carers about joining Sparrow’s network.”</p>
+<p><strong>Issues to fix:</strong></p>
+<ul>
+<li><strong>Remove the second H1.</strong> Keep “FAQs for Clients” as H1, change “FAQs for Carers” to H2.</li>
+<li><strong>Implement FAQ Schema (JSON-LD)</strong> — this page has 3,066 words of Q&amp;A content. FAQ Schema gives you rich results in Google (expandable answers directly in search results). This is a quick win with high impact.</li>
+<li>Consider splitting into two pages if the content grows: <code>/faqs/clients/</code> and <code>/faqs/carers/</code>.</li>
+</ul>
+<hr />
+<h3 id="choosing-your-carer-choosing-your-carer">Choosing Your Carer <code>/choosing-your-carer/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“Choosing your carer | Sparrow Self-Employed Carers” (50 chars)</td>
+<td>Acceptable.</td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“We aim to provide people looking for care with a shortlist of potential carers so you can choose the right one for you…” (160 chars)</td>
+<td>At limit, truncation-risk.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“Choosing your carer”</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>H1-2</strong></td>
+<td>“Choosing your carer”</td>
+<td><strong>Duplicate H1 — same text twice.</strong></td>
+</tr>
+<tr>
+<td><strong>H2s</strong></td>
+<td>“We select outstanding carers, you choose the right one for you” / “1. An initial phone call”</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> <code>how to find a private carer</code> (260/mo, comp 0.77)</p>
+<p><strong>Issues to fix:</strong></p>
+<ul>
+<li><p><strong>Remove the duplicate H1.</strong></p></li>
+<li><p>Only 6 inlinks (3 unique) — this page is nearly orphaned. It needs to be linked from the Find Care page and from relevant blog posts.</p></li>
+<li><p>916 words is adequate.</p></li>
+</ul>
+<hr />
+<h3 id="how-do-sparrow-choose-their-carers-how-do-sparrow-choose-their-carers">How Do Sparrow Choose Their Carers? <code>/how-do-sparrow-choose-their-carers/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“How Do Sparrow Choose Their Carers? | Sparrow Self-Employed Carers” (66 chars)</td>
+<td>Slightly long (aim for &lt;60).</td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“How Do Sparrow Choose Their Carers? When Anna and I started Sparrow in 2023…” (160 chars)</td>
+<td><strong>Opens with the title repeated</strong> — wasted space.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“How Do Sparrow Choose Their Carers?”</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>H1-2</strong></td>
+<td>“How Do Sparrow Choose Their Carers?”</td>
+<td><strong>Duplicate H1 — same text twice.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Primary keyword:</strong> Not a natural keyword target. This is a trust/authority page.</p>
+<p><strong>Issues to fix:</strong></p>
+<ul>
+<li><p><strong>Remove the duplicate H1.</strong></p></li>
+<li><p>Only 1 inlink — this page is effectively orphaned. It needs internal links from the About page and the Become a Carer page.</p></li>
+<li><p><strong>Meta description should not repeat the title.</strong> Rewrite: “Sparrow only works with outstanding carers. Here’s exactly how we vet, interview and select every carer in our network across Northumberland, Tyneside and Cumbria.”</p></li>
+</ul>
+<hr />
+<h3 id="blog-blog">Blog <code>/blog/</code></h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>“Sparrow Carers Blog” (19 chars)</td>
+<td><strong>Wasted title tag.</strong></td>
+</tr>
+<tr>
+<td><strong>Meta</strong></td>
+<td>“Read our latest news, tips and guidance for all self employed carers” (68 chars)</td>
+<td>Too short. Only addresses carers, not clients.</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td>“Blog”</td>
+<td><strong>One-word H1. Waste of SEO signal.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommended title:</strong> “Home Care &amp; Self-Employed Carer Insights | Sparrow Carers Blog” <strong>Recommended H1:</strong> “Insights for Families and Carers” or similar.</p>
+<hr />
+<h2 id="template-page-assessment"><span class="section-num">4</span> Template Page Assessment</h2>
+<p>Tom has created three template types. These are the foundation for scaling the site. Each needs to be evaluated as a repeatable structure.</p>
+<h3 id="template-a-location-pages-client-facing">Template A: Location Pages (Client-Facing)</h3>
+<p><strong>Current URL:</strong> <code>/self-employed-carers-wylam/</code> → <strong>Change to:</strong> <code>/areas/northumberland/wylam/</code> (see Section 2 URL structure) <strong>Title observed:</strong> “Self Employed Carers in Wylam”</p>
+<p><strong>What this template should do:</strong></p>
+<ul>
+<li>Target <code>[service] + [location]</code> keywords (e.g., “home care Hexham”, “home care Morpeth”). <strong>Important:</strong> Our SERP analysis (Section 10) shows “carers [location]” queries return results for carer support charities, not care providers — use “home care [location]” or “care agencies [location]” as primary targets.</li>
+<li>Speak to the adult child audience (53% of search demand per our research)</li>
+<li>Include: areas covered, types of care available, how to get started, local context</li>
+<li>Link to the Find Care page as the primary CTA</li>
+<li>Include or link to relevant carer profiles for that area</li>
+</ul>
+<p><strong>Recommendations for the template:</strong> 1. <strong>Title format:</strong> “[Care Type] in [Location] — Sparrow Self-Employed Carers” (e.g., “Independent Home Care in Hexham — Sparrow Self-Employed Carers”) 2. <strong>H1 format:</strong> “Independent Home Care in [Location]” (preferred — aligns with the keyword intent that Google associates with care providers. Avoid “Carers in [Location]” as H1 — Google interprets this as carer support/charity intent, not care provider intent. See Section 10, SERP finding #2.) 3. <strong>Must include genuine local content.</strong> Our competitor analysis (Section 10) shows most national brands rely on templated location pages — Trinity and Elder swap place names with minimal genuine local detail, while Helping Hands uses deeper service sub-pages but still lacks local specificity. Only Home Instead approaches genuine local content. Sparrow’s advantage is real local knowledge. Each page should mention: specific areas/villages covered from that base, travel times, local context (“Hexham and the surrounding Tyne Valley”), any carers actually based nearby. 4. <strong>Add LocalBusiness Schema</strong> with the service area for that location. 5. <strong>Word count target:</strong> 500-800 words minimum per location page. Thin pages (&lt;300 words) will not rank.</p>
+<p><strong>Priority locations to build (from keyword research):</strong></p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 26%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;">Priority</th>
+<th>Location</th>
+<th>New URL</th>
+<th style="text-align: center;">Search Volume</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td><strong>Newcastle</strong></td>
+<td><code>/areas/newcastle/</code></td>
+<td style="text-align: center;">~2,300/mo</td>
+<td>Clear regional hub. Multiple keyword clusters.</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td><strong>Durham</strong></td>
+<td><code>/areas/durham/</code></td>
+<td style="text-align: center;">~900/mo</td>
+<td>Strong second market.</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td><strong>Northumberland</strong> (county)</td>
+<td><code>/areas/northumberland/</code></td>
+<td style="text-align: center;">~370/mo</td>
+<td>Low competition (0.09). Catches broad searches.</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td><strong>Carlisle</strong></td>
+<td><code>/areas/carlisle/</code></td>
+<td style="text-align: center;">~100/mo</td>
+<td>Hub for west Cumbria.</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td><strong>Hexham</strong></td>
+<td><code>/areas/northumberland/hexham/</code></td>
+<td style="text-align: center;">Pro-rata ~1.3/mo</td>
+<td>Base location. Google Maps value. 10+ providers, no local content.</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td><strong>Morpeth</strong></td>
+<td><code>/areas/northumberland/morpeth/</code></td>
+<td style="text-align: center;">Pro-rata ~1.7/mo</td>
+<td>Affluent market town with elderly population.</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td><strong>Tyne Valley</strong></td>
+<td><code>/areas/northumberland/tyne-valley/</code></td>
+<td style="text-align: center;">Pro-rata ~1.6/mo</td>
+<td>Catchment: Prudhoe, Stocksfield, Wylam.</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td><strong>North Shields / Whitley Bay</strong></td>
+<td><code>/areas/newcastle/north-shields-whitley-bay/</code></td>
+<td style="text-align: center;">Pro-rata ~7.7/mo</td>
+<td>Adjacent coastal towns, single page.</td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td><strong>Blyth / Ashington</strong></td>
+<td><code>/areas/northumberland/blyth-ashington/</code></td>
+<td style="text-align: center;">Pro-rata ~8.0/mo</td>
+<td>Dual market: care demand + carer recruitment.</td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td><strong>Ponteland</strong></td>
+<td><code>/areas/northumberland/ponteland/</code></td>
+<td style="text-align: center;">Pro-rata ~1.4/mo</td>
+<td>Affluent, oldest demographic profile.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Note:</strong> Newcastle, Durham and Northumberland will drive real organic traffic. The smaller town pages drive Google Maps/Local Pack visibility and build topical authority. They’re worth creating but don’t obsess over their organic traffic individually.</p>
+<h3 id="template-b-care-type-pages">Template B: Care Type Pages</h3>
+<p><strong>Current URL:</strong> <code>/type-of-care-dementia/</code> → <strong>Change to:</strong> <code>/types-of-care/dementia/</code> <strong>Title observed:</strong> “Dementia Care in Northumberland, Tyneside &amp; Cumbria”</p>
+<p><strong>What this template should do:</strong></p>
+<ul>
+<li>Target <code>[care type] + [region]</code> keywords</li>
+<li>Establish expertise in specific care needs</li>
+<li>Link to relevant location pages and the Find Care page</li>
+</ul>
+<p><strong>Recommended care type pages to build:</strong></p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr>
+<th>Page</th>
+<th>New URL</th>
+<th>Target Keyword(s)</th>
+<th style="text-align: center;">National Volume</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dementia care</td>
+<td><code>/types-of-care/dementia/</code></td>
+<td>dementia care at home, dementia home care</td>
+<td style="text-align: center;">~2,400/mo</td>
+</tr>
+<tr>
+<td>Live-in care</td>
+<td><code>/types-of-care/live-in/</code></td>
+<td>live in care costs, live in carer</td>
+<td style="text-align: center;">~5,800/mo</td>
+</tr>
+<tr>
+<td>Elderly / personal care</td>
+<td><code>/types-of-care/elderly-personal-care/</code></td>
+<td>private care for elderly at home</td>
+<td style="text-align: center;">~3,600/mo</td>
+</tr>
+<tr>
+<td>Companionship care</td>
+<td><code>/types-of-care/companionship/</code></td>
+<td>companionship for elderly</td>
+<td style="text-align: center;">~260/mo</td>
+</tr>
+<tr>
+<td>Respite care</td>
+<td><code>/types-of-care/respite/</code></td>
+<td>respite care at home</td>
+<td style="text-align: center;">~720/mo</td>
+</tr>
+<tr>
+<td>Night care</td>
+<td><code>/types-of-care/night-care/</code></td>
+<td>night care at home</td>
+<td style="text-align: center;">~480/mo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Template recommendations:</strong> 1. <strong>Title format:</strong> “[Care Type] at Home in Northumberland, Tyneside &amp; Cumbria | Sparrow” 2. <strong>Include:</strong> What this type of care involves, who it’s for, how Sparrow’s carers are trained/experienced in it, typical costs/hours, how to arrange it. 3. <strong>Cross-link</strong> to location pages (“Dementia care in Hexham”, “Dementia care in Newcastle”) if you build location+care-type combinations later. 4. <strong>Word count target:</strong> 800-1,200 words. These are informational/commercial pages — they need depth to rank.</p>
+<h3 id="template-c-carer-job-pages">Template C: Carer Job Pages</h3>
+<p><strong>Current URL:</strong> <code>/care-job-hexham/</code> → <strong>Change to:</strong> <code>/carer-jobs/hexham/</code> <strong>Title observed:</strong> “Carer Job Opportunities in Hexham”</p>
+<p><strong>What this template should do:</strong></p>
+<ul>
+<li>Target carer recruitment keywords for specific locations</li>
+<li>Speak to working-age people considering self-employed care work</li>
+<li>Include: what the role involves, rates, flexibility, how to apply</li>
+</ul>
+<p><strong>Recommended carer job pages:</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Page</th>
+<th>New URL</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Main recruitment hub</td>
+<td><code>/carer-jobs/</code></td>
+<td>Primary landing page for all carer recruitment</td>
+</tr>
+<tr>
+<td>Newcastle jobs</td>
+<td><code>/carer-jobs/newcastle/</code></td>
+<td>Highest working-age population (207,138) and unemployment (5.3%)</td>
+</tr>
+<tr>
+<td>Northumberland jobs</td>
+<td><code>/carer-jobs/northumberland/</code></td>
+<td>Covers Hexham, Morpeth, Blyth, Ashington etc.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommendations:</strong> 1. <strong>Title format:</strong> “Self-Employed Carer Jobs in [Location] | Sparrow Carers” 2. <strong>Include:</strong> Typical hourly rates for the area, travel expectations, types of care work available, what Sparrow provides (training, insurance guidance, client matching). 3. <strong>Cross-link</strong> to the Become a Carer page and to the client-facing location page for the same area. 4. <strong>Consider whether you need per-town job pages.</strong> Our research shows “private carer jobs near me” (5,400/mo nationally) is the dominant carer search — people use “near me”, not town names. A single “Self-Employed Carer Jobs in Northumberland &amp; Tyneside” page may outperform 10 thin town-level pages. Build job pages only for locations where you actively recruit (Newcastle, the main towns).</p>
+<hr />
+<h2 id="missing-pages-content-gap-analysis"><span class="section-num">5</span> Missing Pages — Content Gap Analysis</h2>
+<p>Based on our keyword research, these pages should exist on the site but currently don’t (or timed out during the crawl and may be in progress).</p>
+<h3 id="critical-missing-pages">Critical Missing Pages</h3>
+<table>
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 22%" />
+<col style="width: 13%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;">Priority</th>
+<th>Page</th>
+<th>Recommended URL</th>
+<th>Target Keyword(s)</th>
+<th style="text-align: center;">Monthly Volume</th>
+<th>Why It Matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td><strong>Home Care Costs in Northumberland</strong></td>
+<td><code>/how-much-does-home-care-cost-in-northumberland/</code> (existing slug is fine)</td>
+<td>home care costs, cost of home care for elderly, 24 hour care at home costs</td>
+<td style="text-align: center;">~7,600/mo (national)</td>
+<td>Highest-volume keyword cluster in the entire market. This URL exists but timed out — if being built, it’s the right call.</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td><strong>Newcastle Landing Page</strong></td>
+<td><code>/areas/newcastle/</code></td>
+<td>home care newcastle, care agencies in newcastle</td>
+<td style="text-align: center;">~2,300/mo (local)</td>
+<td>The single highest-volume local keyword cluster. No location page currently exists. Note: “carers newcastle” returns charity results (Section 10) — target “home care” phrasing instead.</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td><strong>Durham Landing Page</strong></td>
+<td><code>/areas/durham/</code></td>
+<td>home care durham</td>
+<td style="text-align: center;">~900/mo (local)</td>
+<td>Second-highest local cluster. Note: “carers durham” returns charity results (Section 10) — target “home care” phrasing instead.</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td><strong>Northumberland County Page</strong></td>
+<td><code>/areas/northumberland/</code></td>
+<td>home care northumberland</td>
+<td style="text-align: center;">~370/mo (local)</td>
+<td>Low competition (0.09). “Carers northumberland” returns carer support charity results — target “home care northumberland” as primary keyword.</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td><strong>Carlisle Landing Page</strong></td>
+<td><code>/areas/carlisle/</code></td>
+<td>home care carlisle, care agencies carlisle</td>
+<td style="text-align: center;">~100/mo (local)</td>
+<td>Thin but real. Only location where local providers currently outrank nationals.</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td><strong>Direct Payments Guide</strong></td>
+<td><code>/direct-payments-carer/</code></td>
+<td>direct payments carer</td>
+<td style="text-align: center;">~1,300/mo (national)</td>
+<td>Competition only 0.12. The single most underexploited keyword in the sector. Directly relevant to Sparrow’s model.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="high-value-content-pages">High-Value Content Pages</h3>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 26%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;">Priority</th>
+<th>Page</th>
+<th>Target Keyword(s)</th>
+<th style="text-align: center;">Volume</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">7</td>
+<td><strong>What Is an Introductory Agency?</strong></td>
+<td>introductory care agency</td>
+<td style="text-align: center;">Low but strategic</td>
+<td>URL exists (<code>/what-is-an-introductory-agency/</code>) — timed out. This is critical for explaining Sparrow’s model vs agency model. Builds trust.</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td><strong>Self-Employed Carer Insurance Guide</strong></td>
+<td>self employed carer insurance, carer insurance uk</td>
+<td style="text-align: center;">~910/mo (national)</td>
+<td>Positions Sparrow as a trusted resource for carers. High-value visitors.</td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td><strong>Private Carer Rates Guide</strong></td>
+<td>self employed carer hourly rate uk, private carers rates</td>
+<td style="text-align: center;">~310/mo (national)</td>
+<td>Transparent pricing builds trust with both audiences.</td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td><strong>Self-Employed Carer Tax &amp; HMRC Guide</strong></td>
+<td>self employed carer hmrc</td>
+<td style="text-align: center;">~40/mo</td>
+<td>Competition 0.13 — almost zero. Easy #1 ranking. Builds enormous trust with carer audience.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="six-month-seo-strategy"><span class="section-num">6</span> Six-Month SEO Strategy</h2>
+<h3 id="phase-1-pre-launch-fixes-before-developer-handover">Phase 1: Pre-Launch Fixes (Before Developer Handover)</h3>
+<p>These should be communicated to the web developer before the site goes live.</p>
+<p><strong>Technical fixes:</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Remove sitewide noindex/nofollow when moving to production domain (sparrowcarers.co.uk)</label></li>
+<li><label><input type="checkbox" /><strong>Restructure URLs before launch</strong> — move template pages to the new <code>/areas/</code>, <code>/types-of-care/</code>, <code>/carer-jobs/</code> structure (see Section 2). Far easier to do now on staging than after launch with redirects.</label></li>
+<li><label><input type="checkbox" />Fix all connection timeout pages — ensure every linked page actually loads</label></li>
+<li><label><input type="checkbox" />Compress the 3.9MB PNG image (<code>Choosing-your-carer-scaled.png</code>)</label></li>
+<li><label><input type="checkbox" />Convert remaining blog thumbnail PNGs to webp format</label></li>
+<li><label><input type="checkbox" />Ensure trailing-slash consistency (currently 7 non-trailing-slash URLs redirect to trailing-slash versions — WordPress should handle this but verify)</label></li>
+<li><label><input type="checkbox" />Set up XML sitemap (likely via Yoast or similar)</label></li>
+<li><label><input type="checkbox" />Set up Google Search Console and submit sitemap</label></li>
+<li><label><input type="checkbox" />Set up Google Analytics 4</label></li>
+<li><label><input type="checkbox" /><strong>Set up 301 redirects from all current Wix URLs to their new WordPress equivalents.</strong> Install a redirect plugin (Redirection, Yoast Premium, or Rank Math) and map every indexed page from the current site to its nearest corresponding page on the new site. This is critical for preserving Sparrow’s existing rankings (#2 for “self employed carers near me”, #9 for “independent carer”) and ensuring any indexed pages or inbound links don’t land on 404 errors. See the redirect mapping table below.</label></li>
+</ul>
+<p><strong>Redirect mapping (current Wix → new WordPress):</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Current Wix URL</th>
+<th>New WordPress URL</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/</code></td>
+<td><code>/</code></td>
+<td>Homepage — preserve featured snippet</td>
+</tr>
+<tr>
+<td><code>/find-care/</code></td>
+<td><code>/find-care/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/become-a-carer/</code></td>
+<td><code>/become-a-carer/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/about-us/</code></td>
+<td><code>/about-us/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/faqs/</code></td>
+<td><code>/faqs/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/blog/</code></td>
+<td><code>/blog/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/choosing-your-carer/</code></td>
+<td><code>/choosing-your-carer/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/how-do-sparrow-choose-their-carers/</code></td>
+<td><code>/how-do-sparrow-choose-their-carers/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/how-much-does-home-care-cost-in-northumberland/</code></td>
+<td><code>/how-much-does-home-care-cost-in-northumberland/</code></td>
+<td>Slug unchanged — verify page exists</td>
+</tr>
+<tr>
+<td><code>/what-is-an-introductory-agency/</code></td>
+<td><code>/what-is-an-introductory-agency/</code></td>
+<td>Slug unchanged — verify page exists</td>
+</tr>
+<tr>
+<td><code>/self-employed-carers-wylam/</code></td>
+<td><code>/areas/northumberland/wylam/</code></td>
+<td>Template page — URL restructured</td>
+</tr>
+<tr>
+<td><code>/care-job-hexham/</code></td>
+<td><code>/carer-jobs/hexham/</code></td>
+<td>Template page — URL restructured</td>
+</tr>
+<tr>
+<td><code>/type-of-care-dementia/</code></td>
+<td><code>/types-of-care/dementia/</code></td>
+<td>Template page — URL restructured</td>
+</tr>
+<tr>
+<td><code>/working-with-your-carer/</code></td>
+<td>Nearest match or <code>/faqs/</code></td>
+<td>Map to most relevant page</td>
+</tr>
+<tr>
+<td><code>/partnerships/</code></td>
+<td><code>/about-us/</code> or new page</td>
+<td>Map to most relevant page</td>
+</tr>
+<tr>
+<td><code>/how-sparrows-network-of-carers-can-support-you/</code></td>
+<td><code>/find-care/</code></td>
+<td>Map to most relevant page</td>
+</tr>
+<tr>
+<td><code>/is-self-employed-care-right-for-me/</code></td>
+<td><code>/become-a-carer/</code></td>
+<td>Map to most relevant page</td>
+</tr>
+<tr>
+<td><code>/thinking-about-becoming-a-self-employed-carer/</code></td>
+<td><code>/become-a-carer/</code></td>
+<td>Map to most relevant page</td>
+</tr>
+<tr>
+<td><code>/why-we-started-sparrow/</code></td>
+<td><code>/about-us/</code></td>
+<td>Map to most relevant page</td>
+</tr>
+<tr>
+<td><code>/case-study-jacky-brown-and-family/</code></td>
+<td>Keep slug or <code>/case-studies/jacky-brown/</code></td>
+<td>Preserve if page exists</td>
+</tr>
+<tr>
+<td><code>/case-study-jim-and-ann-darlington/</code></td>
+<td>Keep slug or <code>/case-studies/jim-ann-darlington/</code></td>
+<td>Preserve if page exists</td>
+</tr>
+<tr>
+<td><code>/case-study-anonymous-client/</code></td>
+<td>Keep slug or <code>/case-studies/anonymous-client/</code></td>
+<td>Preserve if page exists</td>
+</tr>
+<tr>
+<td><code>/wendy-b-carer-case-study/</code></td>
+<td>Keep slug or <code>/case-studies/wendy-b/</code></td>
+<td>Preserve if page exists</td>
+</tr>
+<tr>
+<td><code>/sam-s-carer-case-study/</code></td>
+<td>Keep slug or <code>/case-studies/sam-s/</code></td>
+<td>Preserve if page exists</td>
+</tr>
+<tr>
+<td><code>/alice-s-carer-case-study/</code></td>
+<td>Keep slug or <code>/case-studies/alice-s/</code></td>
+<td>Preserve if page exists</td>
+</tr>
+<tr>
+<td><code>/contact-us/</code></td>
+<td><code>/contact-us/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/terms-and-conditions/</code></td>
+<td><code>/terms-and-conditions/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/privacy-policy/</code></td>
+<td><code>/privacy-policy/</code></td>
+<td>Slug unchanged — verify</td>
+</tr>
+<tr>
+<td><code>/category/finding-care/</code></td>
+<td><code>/blog/</code> or <code>/category/finding-care/</code></td>
+<td>Redirect to blog or keep if WordPress uses same category structure</td>
+</tr>
+<tr>
+<td><code>/category/becoming-a-carer/</code></td>
+<td><code>/blog/</code> or <code>/category/becoming-a-carer/</code></td>
+<td>Same as above</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important:</strong> After launching the new site, test every redirect by visiting each old URL and confirming it lands on the correct new page with a 301 (not 302) status code. Use Screaming Frog or a redirect checker to verify in bulk. Also check Google Search Console for 404 errors in the first 2 weeks after launch and add redirects for any missed URLs.</p>
+<p><strong>On-page fixes (apply to every page):</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Fix all duplicate H1 tags (About, FAQs, Choosing Your Carer, How Do Sparrow Choose)</label></li>
+<li><label><input type="checkbox" />Rewrite page titles per recommendations in Section 3</label></li>
+<li><label><input type="checkbox" />Rewrite meta descriptions per recommendations in Section 3</label></li>
+<li><label><input type="checkbox" />Ensure every page has a single, clear H1 followed by a logical H2/H3 hierarchy</label></li>
+</ul>
+<p><strong>Schema markup:</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Add Organization Schema (JSON-LD) to the homepage</label></li>
+<li><label><input type="checkbox" />Add LocalBusiness Schema with service areas</label></li>
+<li><label><input type="checkbox" />Add FAQ Schema to the FAQs page</label></li>
+<li><label><input type="checkbox" />Add BreadcrumbList Schema sitewide</label></li>
+</ul>
+<p><strong>Google Business Profile:</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Create or optimise Google Business Profile for Sparrow’s Hexham address</label></li>
+<li><label><input type="checkbox" />Consider whether a second GBP for a Newcastle-area service point is appropriate (only if there’s a genuine physical presence)</label></li>
+<li><label><input type="checkbox" />Add service areas covering all towns Sparrow operates in</label></li>
+<li><label><input type="checkbox" />Begin collecting Google reviews from existing clients and carers</label></li>
+</ul>
+<h3 id="phase-2-content-build-months-1-2">Phase 2: Content Build (Months 1-2)</h3>
+<p><strong>Month 1 — foundational pages:</strong></p>
+<table>
+<colgroup>
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 29%" />
+</colgroup>
+<thead>
+<tr>
+<th>Week</th>
+<th>Publish</th>
+<th>URL</th>
+<th>Target Keywords</th>
+<th style="text-align: center;">Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Newcastle landing page</td>
+<td><code>/areas/newcastle/</code></td>
+<td>home care newcastle, care agencies in newcastle</td>
+<td style="text-align: center;">Critical</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Home care costs (if not already built)</td>
+<td><code>/how-much-does-home-care-cost-in-northumberland/</code></td>
+<td>cost of home care, 24hr care costs</td>
+<td style="text-align: center;">Critical</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Durham landing page</td>
+<td><code>/areas/durham/</code></td>
+<td>home care durham</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Northumberland county page</td>
+<td><code>/areas/northumberland/</code></td>
+<td>home care northumberland</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>3</td>
+<td>What is an introductory agency?</td>
+<td><code>/what-is-an-introductory-agency/</code></td>
+<td>introductory care agency</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Carlisle landing page</td>
+<td><code>/areas/carlisle/</code></td>
+<td>home care carlisle</td>
+<td style="text-align: center;">Medium</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Direct payments guide</td>
+<td><code>/direct-payments-carer/</code></td>
+<td>direct payments carer</td>
+<td style="text-align: center;">High (1,300/mo, comp 0.12)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Month 2 — care type pages + carer content:</strong></p>
+<table>
+<colgroup>
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 29%" />
+</colgroup>
+<thead>
+<tr>
+<th>Week</th>
+<th>Publish</th>
+<th>URL</th>
+<th>Target Keywords</th>
+<th style="text-align: center;">Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>Dementia care page</td>
+<td><code>/types-of-care/dementia/</code></td>
+<td>dementia care at home northumberland</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Live-in care page</td>
+<td><code>/types-of-care/live-in/</code></td>
+<td>live in care costs, live in care northumberland</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Elderly personal care page</td>
+<td><code>/types-of-care/elderly-personal-care/</code></td>
+<td>private care for elderly at home</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Carer jobs hub</td>
+<td><code>/carer-jobs/</code></td>
+<td>private carer jobs near me, self employed carer jobs</td>
+<td style="text-align: center;">High</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Hexham location page</td>
+<td><code>/areas/northumberland/hexham/</code></td>
+<td>(Google Maps/Local Pack value)</td>
+<td style="text-align: center;">Medium</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Morpeth location page</td>
+<td><code>/areas/northumberland/morpeth/</code></td>
+<td>(Google Maps/Local Pack value)</td>
+<td style="text-align: center;">Medium</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Respite care page</td>
+<td><code>/types-of-care/respite/</code></td>
+<td>respite care at home</td>
+<td style="text-align: center;">Medium</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Companionship care page</td>
+<td><code>/types-of-care/companionship/</code></td>
+<td>companionship for elderly</td>
+<td style="text-align: center;">Medium</td>
+</tr>
+</tbody>
+</table>
+<h3 id="phase-3-growth-authority-months-3-6">Phase 3: Growth &amp; Authority (Months 3-6)</h3>
+<p><strong>Month 3:</strong></p>
+<ul>
+<li>Build remaining location pages:
+<ul>
+<li><code>/areas/newcastle/north-shields-whitley-bay/</code></li>
+<li><code>/areas/northumberland/blyth-ashington/</code></li>
+<li><code>/areas/northumberland/ponteland/</code></li>
+<li><code>/areas/northumberland/tyne-valley/</code> (Prudhoe, Stocksfield, Wylam)</li>
+</ul></li>
+<li>Publish the insurance guide for carers</li>
+<li>Publish the HMRC/tax guide for carers</li>
+<li>Build carer job sub-pages: <code>/carer-jobs/newcastle/</code>, <code>/carer-jobs/northumberland/</code></li>
+</ul>
+<p><strong>Month 4:</strong></p>
+<ul>
+<li>Publish private carer rates guide (transparent pricing)</li>
+<li>Begin blog content cadence: 2 posts per month targeting long-tail keywords</li>
+<li>Apply for homecare.co.uk listing (the dominant care directory — mandatory)</li>
+<li>Register with Care Sourcer, Lottie, and other comparison directories</li>
+</ul>
+<p><strong>Month 5:</strong></p>
+<ul>
+<li>Refresh the costs page with updated 2026 pricing</li>
+<li>Build internal linking between all location pages, care type pages, and the Find Care page</li>
+<li>Review Search Console data — identify which pages are gaining impressions and optimise those first</li>
+<li>Begin outreach to local health/social care blogs, Northumberland community sites for backlinks</li>
+</ul>
+<p><strong>Month 6:</strong></p>
+<ul>
+<li>Full audit of what’s ranking, what’s not</li>
+<li>Prioritise “striking distance” keywords (positions 5-15) for optimisation</li>
+<li>Plan next 6 months based on data</li>
+<li>Consider content for “caring for elderly parents at home” (top-of-funnel, earlier-stage searchers)</li>
+</ul>
+<h3 id="content-calendar-summary">Content Calendar Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Month</th>
+<th style="text-align: center;">New Pages</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align: center;">7</td>
+<td>Location landing pages + costs page + direct payments</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: center;">8</td>
+<td>Care type pages + carer recruitment + remaining locations</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: center;">6-8</td>
+<td>Remaining locations + carer-facing guides</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align: center;">3-4</td>
+<td>Pricing transparency + blog launch + directory listings</td>
+</tr>
+<tr>
+<td>5</td>
+<td style="text-align: center;">2-3</td>
+<td>Refresh costs + internal linking audit + backlinks</td>
+</tr>
+<tr>
+<td>6</td>
+<td style="text-align: center;">1-2</td>
+<td>Data-driven optimisation + next phase planning</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="technical-issues-summary"><span class="section-num">7</span> Technical Issues Summary</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Issue</th>
+<th>Severity</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sitewide noindex/nofollow</td>
+<td>Critical (at launch)</td>
+<td>Remove when moving to production domain</td>
+</tr>
+<tr>
+<td>301 redirects from Wix URLs to WordPress</td>
+<td>Critical (at launch)</td>
+<td>Install Redirection plugin (or Yoast/Rank Math redirects) and map every current Wix URL to its new WordPress equivalent. See redirect mapping table in Section 6, Phase 1. Without this, Sparrow loses its #2 ranking for “self employed carers near me” and all existing indexed pages return 404.</td>
+</tr>
+<tr>
+<td>URL structure needs restructuring before launch</td>
+<td>High</td>
+<td>Move templates from flat slugs to <code>/areas/</code>, <code>/types-of-care/</code>, <code>/carer-jobs/</code> hierarchy (see Section 2)</td>
+</tr>
+<tr>
+<td>24 pages returning connection timeout</td>
+<td>High</td>
+<td>Investigate — either build these pages or remove the links to them</td>
+</tr>
+<tr>
+<td>3.9MB PNG image</td>
+<td>Medium</td>
+<td>Compress or convert to webp</td>
+</tr>
+<tr>
+<td>Blog thumbnails in PNG format (138-193KB each)</td>
+<td>Low</td>
+<td>Convert to webp</td>
+</tr>
+<tr>
+<td>Duplicate H1 tags on 4 pages</td>
+<td>Medium</td>
+<td>Remove duplicate H1, demote to H2</td>
+</tr>
+<tr>
+<td>Non-trailing-slash redirects (7 URLs)</td>
+<td>Low</td>
+<td>WordPress usually handles this — verify after launch</td>
+</tr>
+<tr>
+<td>No Schema markup detected</td>
+<td>Medium</td>
+<td>Implement Organization, LocalBusiness, FAQ, BreadcrumbList</td>
+</tr>
+<tr>
+<td>No XML sitemap visible</td>
+<td>Medium</td>
+<td>Generate via Yoast SEO or similar plugin</td>
+</tr>
+<tr>
+<td>Blog page pagination issue (<code>/blog/page/2/?df_blog</code>)</td>
+<td>Low</td>
+<td>The <code>?df_blog</code> parameter suggests the DiviFlash plugin is creating non-standard pagination URLs — verify these resolve correctly</td>
+</tr>
+<tr>
+<td><code>/?p=620</code> linked from somewhere</td>
+<td>Low</td>
+<td>This is a draft post with an internal link pointing to it — find and fix the link</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="what-you-can-do-vs-what-ill-handle"><span class="section-num">8</span> What You Can Do vs What I’ll Handle</h2>
+<h3 id="tom-and-the-team-can-do">Tom and the team can do:</h3>
+<ul>
+<li><strong>Write location page content</strong> using the template — you know the areas better than anyone. I’ll provide content briefs with target keywords, word count, and structure for each page.</li>
+<li><strong>Write case studies and blog posts</strong> — your real stories are your competitive advantage. No agency can fake this.</li>
+<li><strong>Manage Google Business Profile</strong> — regular posts, responding to reviews, uploading photos of carers (with permission).</li>
+<li><strong>Update the costs page</strong> when rates change.</li>
+<li><strong>Collect Google reviews</strong> — ask satisfied clients and carers to leave reviews. Review velocity (getting reviews regularly) matters more than having 50 on day one.</li>
+<li><strong>Submit to directories</strong> — homecare.co.uk, Care Sourcer, Lottie, local directories. I’ll provide a list.</li>
+</ul>
+<h3 id="ill-handle">I’ll handle:</h3>
+<ul>
+<li><strong>Technical SEO fixes</strong> — title tags, meta descriptions, schema markup, sitemap, redirects.</li>
+<li><strong>Keyword research and content briefs</strong> — telling you exactly what each page should target and why.</li>
+<li><strong>Monthly Search Console review</strong> — what’s ranking, what’s gaining, what needs attention.</li>
+<li><strong>Competitor monitoring</strong> — tracking what national brands and local providers are doing.</li>
+<li><strong>On-page optimisation</strong> — reviewing and refining content Tom writes before publication.</li>
+<li><strong>Internal linking strategy</strong> — ensuring every page connects correctly to the rest of the site.</li>
+<li><strong>Performance tracking</strong> — monthly report showing progress against baseline.</li>
+</ul>
+<hr />
+<h2 id="key-findings-from-keyword-research-summary"><span class="section-num">9</span> Key Findings from Keyword Research (Summary)</h2>
+<p>Full research documents are available separately. The headlines:</p>
+<p><strong>National opportunity:</strong></p>
+<ul>
+<li>The “independent carers” keyword space has ~6,090 searches/month nationally across buyer and carer audiences</li>
+<li>Sparrow holds a featured snippet for “self employed carers near me” (140/mo) and sits at position 12 for “self employed carer” (390/mo) — both are genuine competitive assets. Earlier research indicated a #5 ranking for “independent carers” (1,300/mo); Semrush’s February 2026 data no longer shows this keyword in Sparrow’s top 10, suggesting it may have slipped or fluctuated. This makes the new site’s on-page optimisation for “independent carers” on the homepage even more important — it’s a position to reclaim, not just defend.</li>
+<li>“Direct payments carer” (1,300/mo, competition 0.12) is the single most underexploited keyword in the sector</li>
+<li>Seasonal peak in October-November — content should be live by September to capture it</li>
+</ul>
+<p><strong>Local opportunity:</strong></p>
+<ul>
+<li>Newcastle is the regional search hub (~2,300 measurable monthly searches)</li>
+<li>No locally-owned provider ranks across more than 2-3 of the top 12 local search terms</li>
+<li>“Carers [location]” queries consistently return carer support charity results, not care providers (Section 10 confirms this across Newcastle, Northumberland, and Durham). Location pages should target “home care [location]” instead.</li>
+<li>Helping Hands dominates locally (ranks in 6/12 searches — see Section 10 SERP map) but with thin, auto-generated pages</li>
+</ul>
+<p><strong>The three-persona insight:</strong> Our research identified three distinct search audiences: 1. <strong>Elderly people searching for their own care</strong> (~30% of buyer searches) 2. <strong>Adult children searching for parents</strong> (~70% of buyer searches) — the dominant audience 3. <strong>Carers looking for work</strong> — driven by working-age population, not elderly population</p>
+<p>This means: Newcastle is the strongest market (largest absolute elderly population AND largest working-age population). Content should primarily speak to the worried adult child, not to the elderly person directly. Carer recruitment content should target different keywords and demographics than client-facing content.</p>
+<hr />
+<h2 id="competitor-analysis"><span class="section-num">10</span> Competitor Analysis</h2>
+<h3 id="how-we-identified-competitors">How We Identified Competitors</h3>
+<p>Competitors were identified from three independent sources, then grouped into tiers based on their relationship to Sparrow’s market:</p>
+<ol type="1">
+<li><strong>Semrush Organic Competitors</strong> (February 2026) — identified 34 domains with keyword overlap. The closest five: athomecaregroup.co.uk, nacas.org.uk, friendshelpingathome.co.uk, gladys.care, and carematch.com.</li>
+<li><strong>Ahrefs Keyword Competitors</strong> (February 2026) — identified overlapping domains including curamcare.com, primecarers.co.uk, and myhometouch.com.</li>
+<li><strong>Manual SERP analysis</strong> — the national franchises that dominate local care searches in Northumberland, Tyneside, and Durham: Helping Hands, Home Instead, Bluebird Care, Trinity Homecare, and Elder.</li>
+</ol>
+<p>The Semrush and Ahrefs competitors overlap with Sparrow on self-employed carer keywords — they’re competing for the same informational and commercial searches. The national franchises operate in a different keyword universe entirely (location-based searches like “home care Newcastle”) but will become direct competitors as Sparrow builds location pages.</p>
+<p><strong>Tiering approach:</strong></p>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 27%" />
+<col style="width: 27%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;">Tier</th>
+<th>Description</th>
+<th>Competitors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td>National franchises with local search dominance</td>
+<td>Helping Hands, Home Instead, Bluebird Care, Trinity Homecare, Elder</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td>Keyword overlap competitors (Semrush)</td>
+<td>At Home Care Group, NACAS, Friends Helping at Home, Gladys, CareMatch</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td>Keyword overlap competitors (Ahrefs)</td>
+<td>Curam Care, Prime Carers, MyHomeTouch</td>
+</tr>
+</tbody>
+</table>
+<h3 id="competitor-landscape-overview">Competitor Landscape Overview</h3>
+<p>Sparrow operates in a two-front competitive landscape. On one front, national franchises dominate local care searches with programmatic location pages — they have the domain authority and page count, but their content is templated and their local presence is often superficial. On the other front, smaller independents and directories compete for the same “self-employed carer” keyword cluster where Sparrow currently ranks.</p>
+<p>The critical finding: <strong>no competitor combines genuine local knowledge with the self-employed carer model.</strong> The national franchises employ carers directly (except Elder, which uses a platform model similar to Sparrow’s). The smaller independents have the model but not the local SEO infrastructure. This is Sparrow’s strategic gap to fill.</p>
+<p><strong>Organic Scale Comparison</strong></p>
+<p><em>Source: DataForSEO Labs, 24 February 2026. UK Google data.</em></p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 20%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Competitor</th>
+<th style="text-align: center;">Tier</th>
+<th style="text-align: right;">Organic Keywords</th>
+<th style="text-align: right;">Est. Monthly Traffic</th>
+<th style="text-align: right;">Traffic Value</th>
+<th style="text-align: right;">Page 1 Rankings (#4-10)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sparrow Carers</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">£158</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td><strong>Helping Hands</strong></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">22,369</td>
+<td style="text-align: right;">288,683</td>
+<td style="text-align: right;">£1,725,625</td>
+<td style="text-align: right;">3,945</td>
+</tr>
+<tr>
+<td><strong>Home Instead</strong></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">30,170</td>
+<td style="text-align: right;">161,229</td>
+<td style="text-align: right;">£506,826</td>
+<td style="text-align: right;">4,277</td>
+</tr>
+<tr>
+<td><strong>Bluebird Care</strong></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">6,897</td>
+<td style="text-align: right;">100,278</td>
+<td style="text-align: right;">£507,321</td>
+<td style="text-align: right;">1,555</td>
+</tr>
+<tr>
+<td><strong>Trinity Homecare</strong></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">4,902</td>
+<td style="text-align: right;">16,006</td>
+<td style="text-align: right;">£89,696</td>
+<td style="text-align: right;">929</td>
+</tr>
+<tr>
+<td><strong>Elder</strong></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">32,738</td>
+<td style="text-align: right;">138,561</td>
+<td style="text-align: right;">£538,731</td>
+<td style="text-align: right;">7,622</td>
+</tr>
+</tbody>
+</table>
+<p>The scale of the gap is stark: Sparrow has 23 organic keywords; the smallest Tier 1 competitor (Trinity) has 4,902. This is not a competitive deficit that can be closed with on-page optimisation alone — it requires the systematic content build outlined in Phase 2 and Phase 3 of this strategy. But it also confirms the opportunity: every one of these competitors built their keyword portfolios through location and service pages, the exact strategy Sparrow is about to execute.</p>
+<p><strong>Competitor Profile Comparison</strong></p>
+<table>
+<colgroup>
+<col style="width: 8%" />
+<col style="width: 14%" />
+<col style="width: 8%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 8%" />
+</colgroup>
+<thead>
+<tr>
+<th>Competitor</th>
+<th style="text-align: center;">Tier</th>
+<th>CQC Rating</th>
+<th style="text-align: center;">Local Phone</th>
+<th style="text-align: center;">Local Office</th>
+<th style="text-align: center;">Named Staff</th>
+<th style="text-align: center;">Location Pages</th>
+<th>Content Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sparrow Carers</strong></td>
+<td style="text-align: center;">—</td>
+<td>Pending</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Hexham</td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">0 (building)</td>
+<td>Authentic local</td>
+</tr>
+<tr>
+<td><strong>Helping Hands</strong></td>
+<td style="text-align: center;">1</td>
+<td>Good</td>
+<td style="text-align: center;">0191</td>
+<td style="text-align: center;">Yes (NE6)</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">8+ service sub-pages</td>
+<td>Deep template</td>
+</tr>
+<tr>
+<td><strong>Home Instead</strong></td>
+<td style="text-align: center;">1</td>
+<td>Outstanding</td>
+<td style="text-align: center;">0191</td>
+<td style="text-align: center;">Yes (NE3)</td>
+<td style="text-align: center;">6+ named</td>
+<td style="text-align: center;">1+ sub-location</td>
+<td>Semi-unique local</td>
+</tr>
+<tr>
+<td><strong>Bluebird Care</strong></td>
+<td style="text-align: center;">1</td>
+<td>Outstanding</td>
+<td style="text-align: center;">0191</td>
+<td style="text-align: center;">Partial</td>
+<td style="text-align: center;">Limited</td>
+<td style="text-align: center;">3+ neighbourhood</td>
+<td>Balanced</td>
+</tr>
+<tr>
+<td><strong>Trinity Homecare</strong></td>
+<td style="text-align: center;">1</td>
+<td>Outstanding</td>
+<td style="text-align: center;">0207 (London)</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">2 named</td>
+<td style="text-align: center;">10+ town pages</td>
+<td>Programmatic local</td>
+</tr>
+<tr>
+<td><strong>Elder</strong></td>
+<td style="text-align: center;">1</td>
+<td>N/A (platform)</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">15+ town pages</td>
+<td>Programmatic template</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Keyword Overlap Competitors</strong> (DataForSEO, top 30 by shared keywords with Sparrow):</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 20%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 20%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Competitor</th>
+<th style="text-align: center;">Shared Keywords</th>
+<th style="text-align: right;">Their Total Keywords</th>
+<th style="text-align: right;">Est. Traffic</th>
+<th style="text-align: center;">Avg. Position</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>elder.org</td>
+<td style="text-align: center;">23</td>
+<td style="text-align: right;">32,738</td>
+<td style="text-align: right;">138,561</td>
+<td style="text-align: center;">19.5</td>
+<td>Platform/marketplace</td>
+</tr>
+<tr>
+<td>myhometouch.com</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: right;">8,520</td>
+<td style="text-align: right;">37,418</td>
+<td style="text-align: center;">15.8</td>
+<td>Home care platform</td>
+</tr>
+<tr>
+<td>curamcare.com</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: right;">2,598</td>
+<td style="text-align: right;">5,050</td>
+<td style="text-align: center;">15.4</td>
+<td>Care provider</td>
+</tr>
+<tr>
+<td>thegoodcaregroup.com</td>
+<td style="text-align: center;">19</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: center;">5.8</td>
+<td>Managed care provider</td>
+</tr>
+<tr>
+<td>athomecaregroup.co.uk</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: right;">173</td>
+<td style="text-align: right;">1,621</td>
+<td style="text-align: center;">15.8</td>
+<td>Care agency</td>
+</tr>
+<tr>
+<td>primecarers.co.uk</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: right;">6,252</td>
+<td style="text-align: right;">12,201</td>
+<td style="text-align: center;">10.4</td>
+<td>Carer platform</td>
+</tr>
+<tr>
+<td>homecare.co.uk</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: center;">24.4</td>
+<td>Care directory</td>
+</tr>
+<tr>
+<td>helpinghandshomecare.co.uk</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: right;">22,369</td>
+<td style="text-align: right;">288,683</td>
+<td style="text-align: center;">29.4</td>
+<td>National franchise</td>
+</tr>
+<tr>
+<td>trinityhomecare.co.uk</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: right;">4,902</td>
+<td style="text-align: right;">16,006</td>
+<td style="text-align: center;">34.4</td>
+<td>National franchise</td>
+</tr>
+<tr>
+<td>friendshelpingathome.co.uk</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">226</td>
+<td style="text-align: center;">19.0</td>
+<td>Small care provider</td>
+</tr>
+</tbody>
+</table>
+<h3 id="local-serp-dominance-map">Local SERP Dominance Map</h3>
+<p><em>Source: DataForSEO SERP live data, 24 February 2026. UK Google desktop results. Keyword volumes from Keywords Everywhere. Spot-checked against live Google results for 4 keywords — positions vary ±2-4 spots due to location and personalisation, but competitive landscape and key findings are consistent.</em></p>
+<p>This table shows where each Tier 1 competitor actually ranks (organic position) for each of the 12 local keywords Sparrow needs to target. SERP features (Local Pack, Featured Snippet, AI Overview) are noted where present.</p>
+<table>
+<colgroup>
+<col style="width: 7%" />
+<col style="width: 12%" />
+<col style="width: 7%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Keyword</th>
+<th style="text-align: center;">Volume</th>
+<th>SERP Features</th>
+<th style="text-align: center;">Helping Hands</th>
+<th style="text-align: center;">Home Instead</th>
+<th style="text-align: center;">Bluebird Care</th>
+<th style="text-align: center;">Trinity</th>
+<th style="text-align: center;">Elder</th>
+<th style="text-align: center;">Sparrow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>home care newcastle</td>
+<td style="text-align: center;">320/mo</td>
+<td>Local Pack</td>
+<td style="text-align: center;">#6</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#9</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>carers newcastle</td>
+<td style="text-align: center;">90/mo</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>care agencies in newcastle</td>
+<td style="text-align: center;">320/mo</td>
+<td>Local Pack</td>
+<td style="text-align: center;">#6</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>home care northumberland</td>
+<td style="text-align: center;">20/mo</td>
+<td>Local Pack</td>
+<td style="text-align: center;">#4</td>
+<td style="text-align: center;">#5</td>
+<td style="text-align: center;">#3</td>
+<td style="text-align: center;">#6</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>carers northumberland</td>
+<td style="text-align: center;">320/mo</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>home care durham</td>
+<td style="text-align: center;">70/mo</td>
+<td>Local Pack</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#8</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#6</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>carers durham</td>
+<td style="text-align: center;">320/mo</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>home care carlisle</td>
+<td style="text-align: center;">30/mo</td>
+<td>Local Pack</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#2</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>independent carers northumberland</td>
+<td style="text-align: center;">~0</td>
+<td>—</td>
+<td style="text-align: center;">#4</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#10</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>self employed carers near me</td>
+<td style="text-align: center;">110/mo</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#8</td>
+<td style="text-align: center;"><strong>#2</strong></td>
+</tr>
+<tr>
+<td>dementia care at home newcastle</td>
+<td style="text-align: center;">~0</td>
+<td>Local Pack, FS</td>
+<td style="text-align: center;"><strong>#1</strong></td>
+<td style="text-align: center;">FS</td>
+<td style="text-align: center;">#7</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>private carers near me</td>
+<td style="text-align: center;">1,600/mo</td>
+<td>Local Pack</td>
+<td style="text-align: center;">#8</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">#10</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+<p><em>FS = Featured Snippet. Home Instead holds the Featured Snippet for “dementia care at home newcastle”.</em></p>
+<p><strong>Tier 1 SERP appearances:</strong> Helping Hands 6/12, Bluebird Care 5/12, Home Instead 2/12, Trinity 2/12, Elder 2/12, <strong>Sparrow 1/12</strong>.</p>
+<p><strong>Key findings from live SERP data:</strong></p>
+<ol type="1">
+<li><strong>Helping Hands is the most visible locally</strong> — appearing in 6 of 12 SERPs and holding position #1 for “dementia care at home newcastle”. But they never rank above #4, confirming their pages don’t dominate any single keyword.</li>
+<li><strong>“Carers [location]” returns charity results, not care providers.</strong> “Carers newcastle”, “carers northumberland”, and “carers durham” are all dominated by carer support charities (Newcastle Carers, Carers UK, carers.org). This is a critical keyword targeting insight: <strong>Sparrow should prioritise “home care [location]” and “care agencies [location]” for location pages, not “carers [location]”</strong> — the latter keyword speaks to a different audience entirely (unpaid family carers seeking support).</li>
+<li><strong>“Home care northumberland” is the most competitive local keyword</strong> — all four local-office competitors rank in the top 6. But the #1 and #2 positions are held by directories (homecare.co.uk, ageuk.org.uk), not providers. A strong provider page can break through.</li>
+<li><strong>Sparrow ranks #2 for “self employed carers near me”</strong> — ahead of all national franchises. This validates the existing keyword strategy and the importance of protecting this ranking during the migration. Only athomecaregroup.co.uk (#1) and Elder (#8) also appear.</li>
+<li><strong>Home Instead holds a valuable Featured Snippet</strong> for “dementia care at home newcastle” — this is a position Sparrow could target with a strong dementia care page (Section 4, Template B).</li>
+<li><strong>“Private carers near me” (1,600/mo) is the highest-volume keyword</strong> but dominated by NHS, directories, and Gumtree. Helping Hands (#8) and Elder (#10) barely make the top 10. This is a hard keyword to crack but worth targeting long-term.</li>
+<li><strong>Carlisle is the least contested market</strong> — only Bluebird Care (#2) appears from the Tier 1 competitors. This confirms Carlisle as a quick win for Sparrow’s location page expansion.</li>
+<li><strong>Local Pack appears in 8 of 12 SERPs</strong> — reinforcing the importance of Google Business Profile optimisation (Phase 1) alongside organic content.</li>
+</ol>
+<h3 id="tier-1-national-franchise-profiles">Tier 1: National Franchise Profiles</h3>
+<h4 id="helping-hands-home-care">Helping Hands Home Care</h4>
+<p><strong>Newcastle URL:</strong> helpinghandshomecare.co.uk/our-locations/newcastle/ <strong>CQC:</strong> Good (May 2023) | <strong>Local office:</strong> 274 Chillingham Road, NE6 5LQ | <strong>Phone:</strong> 0191 500 8915 <strong>Organic scale:</strong> 22,369 keywords | 288,683 est. monthly traffic | £1.7M traffic value | Appears in 6/12 local SERPs</p>
+<p><strong>What they do well:</strong></p>
+<ul>
+<li>Deepest service sub-page architecture of any competitor — 8+ pages under Newcastle covering live-in care, community care, domiciliary care, elderly care, personal care, supported living, housekeeping, and emergency care</li>
+<li>Physical local office with a 0191 number and 24-hour on-call team</li>
+<li>Clean breadcrumb navigation (Home &gt; Our Locations &gt; Newcastle)</li>
+<li>Nearby location pages for Wallsend and Whitley Bay create a local cluster</li>
+</ul>
+<p><strong>Where they’re vulnerable:</strong></p>
+<ul>
+<li>CQC rating is only “Good” — three other Tier 1 competitors have “Outstanding”</li>
+<li>Content is templated with minimal genuine Newcastle detail — no named neighbourhoods, no local landmarks, no community references</li>
+<li>No visible carer profiles or named team members on the main page</li>
+<li>Testimonials appear generic with no local context</li>
+<li>Postcode coverage not prominently listed</li>
+</ul>
+<p><strong>What Sparrow can learn:</strong> Helping Hands proves the value of deep service sub-pages under each location. But their templated approach is beatable with genuine local content.</p>
+<hr />
+<h4 id="home-instead-newcastle">Home Instead Newcastle</h4>
+<p><strong>Newcastle URL:</strong> homeinstead.co.uk/newcastle/ <strong>CQC:</strong> Outstanding | <strong>Local office:</strong> 14 Lansdowne Terrace, NE3 1HN | <strong>Phone:</strong> 0191 213 5505 <strong>Organic scale:</strong> 30,170 keywords | 161,229 est. monthly traffic | £507K traffic value | Appears in 2/12 local SERPs + holds Featured Snippet for dementia care</p>
+<p><strong>What they do well:</strong></p>
+<ul>
+<li><strong>The benchmark for local authenticity.</strong> Named local owners (Cath and Andrew Fullerton, since 2012), 6+ named staff with roles (Sharon — Operations Manager/Nurse, Vicky and Pam — Field Supervisors, Emma — Trainer)</li>
+<li>CQC Outstanding — the strongest quality signal available</li>
+<li>34+ postcodes explicitly listed (NE1-NE7, NE12, NE13)</li>
+<li>10+ named areas (Gosforth, Fenham, Walker/Byker, Kingston Park, Jesmond, Forest Hall, Kenton/Coxlodge)</li>
+<li>Sub-location pages for specific areas like Kingston Park</li>
+<li>Specialist service depth — dedicated pages for dementia care, companionship, palliative care, Parkinson’s, neurological conditions</li>
+</ul>
+<p><strong>Where they’re vulnerable:</strong></p>
+<ul>
+<li>Still relies partly on franchise templates despite the local ownership</li>
+<li>No pricing transparency</li>
+<li>No blog posts about Newcastle events or local partnerships</li>
+<li>Sub-location pages may be thin</li>
+<li>No visible Trustpilot or Google review count on the page</li>
+</ul>
+<p><strong>What Sparrow can learn:</strong> Home Instead’s naming of real people is their biggest asset. Sparrow should feature Tom, Anna, and real carer profiles with photos even more prominently. But Home Instead can’t match Sparrow’s self-employed model story — that’s a genuine differentiator they can’t replicate.</p>
+<hr />
+<h4 id="bluebird-care-newcastle">Bluebird Care Newcastle</h4>
+<p><strong>Newcastle URL:</strong> bluebirdcare.co.uk/newcastle <strong>CQC:</strong> Outstanding | <strong>Local office:</strong> Address not prominent | <strong>Phone:</strong> 0191 341 0190 <strong>Organic scale:</strong> 6,897 keywords | 100,278 est. monthly traffic | £507K traffic value | Appears in 5/12 local SERPs</p>
+<p><strong>What they do well:</strong></p>
+<ul>
+<li>CQC Outstanding with “Premium Home Care” positioning</li>
+<li>Dedicated neighbourhood pages (Gosforth &amp; Jesmond, Kingston Park) under “Care in Our Community”</li>
+<li>13+ named areas covered</li>
+<li><strong>“Local Insights” content hub</strong> — the only competitor with a local content marketing strategy</li>
+<li>“Finding Home Care in Newcastle” guide page captures informational search intent</li>
+<li>Good balance of depth (service pages) and breadth (neighbourhood pages)</li>
+</ul>
+<p><strong>Where they’re vulnerable:</strong></p>
+<ul>
+<li>Physical office address not prominently featured</li>
+<li>Staff profiles thin — no named team members visible on the main page</li>
+<li>“Premium Home Care” branding is consistent nationally (franchise template feel)</li>
+<li>No pricing information</li>
+<li>Specific postcodes not listed</li>
+<li>Specialist services vaguely described</li>
+</ul>
+<p><strong>What Sparrow can learn:</strong> Bluebird’s “Local Insights” content hub is the right idea — local content marketing builds topical authority. Sparrow’s blog should follow this approach with genuinely local care content.</p>
+<hr />
+<h4 id="trinity-homecare">Trinity Homecare</h4>
+<p><strong>Northumberland URL:</strong> trinityhomecare.co.uk/areas-we-cover/home-care-northumberland/ <strong>CQC:</strong> Outstanding (“top 4% of providers”) | <strong>Local office:</strong> None | <strong>Phone:</strong> 0207 183 4884 (London) <strong>Organic scale:</strong> 4,902 keywords | 16,006 est. monthly traffic | £90K traffic value | Appears in 2/12 local SERPs</p>
+<p><strong>What they do well:</strong></p>
+<ul>
+<li><strong>Best programmatic local SEO</strong> — 10+ dedicated town pages (Hexham, Alnwick, Ponteland, Morpeth, Blyth, Cramlington, Ashington, Bedlington, Prudhoe, Berwick)</li>
+<li>Street-level detail on sub-pages — Hexham page references Hencotes, Beaumont Street, Battle Hill, Hexham Abbey, Hexham Old Gaol</li>
+<li>Named carer profiles with career histories (Lisa with NVQ 5 in Health &amp; Social Care, Victoria Sharp from 2018)</li>
+<li>CQC Outstanding, framed as “top 4%” which is compelling</li>
+<li>Multi-award-winning positioning</li>
+</ul>
+<p><strong>Where they’re vulnerable:</strong></p>
+<ul>
+<li><strong>London phone number (0207) is a fatal trust signal</strong> for a Northumberland service — feels remote and national</li>
+<li>No local office address in Northumberland</li>
+<li>Town pages follow a clear template with swapped place names despite the local detail</li>
+<li>Narrow service focus — almost exclusively live-in care</li>
+<li>No Newcastle city page at all</li>
+<li>Limited opening hours (Mon-Fri 9-6, weekends 9-5)</li>
+</ul>
+<p><strong>What Sparrow can learn:</strong> Trinity proves that street-level local detail works for SEO — referencing specific streets and landmarks is smart. But their London phone number undermines everything. Sparrow’s genuine Hexham base is a structural advantage Trinity can never match.</p>
+<hr />
+<h4 id="elder">Elder</h4>
+<p><strong>Northumberland URL:</strong> elder.org/our-locations/north-east/northumberland/ <strong>CQC:</strong> Not applicable (platform) | <strong>Local office:</strong> None | <strong>Phone:</strong> Not local <strong>Organic scale:</strong> 32,738 keywords | 138,561 est. monthly traffic | £539K traffic value | Appears in 2/12 local SERPs</p>
+<p><strong>What they do well:</strong></p>
+<ul>
+<li><strong>Broadest programmatic coverage</strong> — 15+ Northumberland town pages plus thousands nationally</li>
+<li><strong>Only competitor with pricing transparency</strong> — “from £1,150 per week” clearly stated</li>
+<li>“Care in place within 24-48 hours” speed positioning</li>
+<li>700+ Trustpilot reviews — strongest social proof of any competitor</li>
+<li>Local authority funding guidance helps families understand costs</li>
+<li>4-level breadcrumb hierarchy (Our Locations &gt; North East &gt; Northumberland &gt; Town)</li>
+</ul>
+<p><strong>Where they’re vulnerable:</strong></p>
+<ul>
+<li>No CQC registration — major trust gap vs regulated competitors</li>
+<li>No local office, no local team, no local phone number</li>
+<li>Town pages are generic templates with swapped place names</li>
+<li>Platform model may confuse families who expect a care provider, not a marketplace</li>
+<li>Live-in care only — no visiting care, hourly care, or companionship options</li>
+</ul>
+<p><strong>What Sparrow can learn:</strong> Elder’s pricing transparency is a significant differentiator that no other competitor offers. Sparrow should consider publishing indicative pricing on its costs page. But Elder’s complete lack of local presence is its weakness — Sparrow can position as “the local alternative to Elder” with the same self-employed carer model but genuine community roots.</p>
+<h3 id="tier-23-keyword-overlap-competitors">Tier 2/3: Keyword Overlap Competitors</h3>
+<p>These competitors were identified by Semrush and Ahrefs as sharing keywords with Sparrow — primarily around the “self employed carer” cluster. They represent a different competitive front from the national franchises.</p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th>Competitor</th>
+<th>Type</th>
+<th style="text-align: right;">Keywords</th>
+<th style="text-align: right;">Est. Traffic</th>
+<th>Keyword Overlap</th>
+<th>Threat Level</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>myhometouch.com</strong></td>
+<td>Home care platform</td>
+<td style="text-align: right;">8,520</td>
+<td style="text-align: right;">37,418</td>
+<td>20 shared keywords</td>
+<td>Medium — large organic footprint, national platform</td>
+</tr>
+<tr>
+<td><strong>primecarers.co.uk</strong></td>
+<td>Carer platform</td>
+<td style="text-align: right;">6,252</td>
+<td style="text-align: right;">12,201</td>
+<td>18 shared keywords</td>
+<td>Medium — similar self-employed carer model nationally</td>
+</tr>
+<tr>
+<td><strong>curamcare.com</strong></td>
+<td>Care provider</td>
+<td style="text-align: right;">2,598</td>
+<td style="text-align: right;">5,050</td>
+<td>20 shared keywords</td>
+<td>Low-Medium — different geographic focus</td>
+</tr>
+<tr>
+<td><strong>nacas.org.uk</strong></td>
+<td>Industry body/charity</td>
+<td style="text-align: right;">282</td>
+<td style="text-align: right;">672</td>
+<td>—</td>
+<td>Low — informational, not commercial competitor</td>
+</tr>
+<tr>
+<td><strong>friendshelpingathome.co.uk</strong></td>
+<td>Small care provider</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">226</td>
+<td>13 shared keywords</td>
+<td>Low — similar model but different region, tiny traffic</td>
+</tr>
+<tr>
+<td><strong>gladys.care</strong></td>
+<td>Care platform/marketplace</td>
+<td style="text-align: right;">194</td>
+<td style="text-align: right;">3,836</td>
+<td>—</td>
+<td>Low-Medium — platform model, efficient traffic per keyword</td>
+</tr>
+<tr>
+<td><strong>athomecaregroup.co.uk</strong></td>
+<td>Care agency</td>
+<td style="text-align: right;">173</td>
+<td style="text-align: right;">1,621</td>
+<td>18 shared keywords</td>
+<td>Low — small, different geography</td>
+</tr>
+<tr>
+<td><strong>carematch.com</strong></td>
+<td>Care directory/comparison</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">932</td>
+<td>—</td>
+<td>Low — directory, not direct competitor</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key insights:</strong></p>
+<ol type="1">
+<li><strong>MyHomeTouch and Prime Carers are bigger than they look.</strong> Both have larger keyword portfolios than Trinity Homecare (4,902), making them mid-tier competitors by organic scale. MyHomeTouch in particular drives 37,418 estimated monthly visits — more than double Trinity’s. These are national platforms competing for the same “self-employed carer” and “home care” keyword clusters that Sparrow will target.</li>
+<li><strong>None are locally focused in Northumberland or Tyneside.</strong> They compete with Sparrow for national informational keywords (“self employed carer”, “how to become a private carer”) but not for the local commercial keywords (“home care Newcastle”) that will drive Sparrow’s growth. As Sparrow builds location pages, these competitors become less relevant to its core market.</li>
+<li><strong>The self-employed carer keyword cluster is crowded nationally.</strong> Sparrow’s current #2 ranking for “self employed carers near me” is valuable precisely because it’s hard-won territory against these national platforms.</li>
+</ol>
+<h3 id="strategic-implications">Strategic Implications</h3>
+<p><strong>1. Sparrow’s structural advantage is real.</strong> No competitor combines genuine local knowledge, named team members, a physical Hexham base, AND the self-employed carer model. The national franchises employ carers directly (except Elder, which uses a platform model similar to Sparrow’s). The smaller independents have the model but not the local SEO infrastructure. Sparrow is uniquely positioned to be the authentic local provider with a distinctive carer model.</p>
+<p><strong>2. Content quality beats content volume.</strong> Trinity Homecare and Elder prove you can build 10-15 location pages and still feel templated. Home Instead proves that fewer pages with genuine local detail outperform many thin pages. Sparrow’s location pages should prioritise depth over breadth — 10 genuinely local pages will outrank 50 templated ones.</p>
+<p><strong>3. CQC Outstanding is table stakes.</strong> Three of five Tier 1 competitors hold CQC Outstanding ratings. If Sparrow achieves this (or when it does), the rating should be featured prominently. Until then, transparency about being newly established, combined with the strength of the founder story, is the right positioning.</p>
+<p><strong>4. Named people build trust.</strong> Home Instead’s biggest competitive advantage isn’t their franchise brand — it’s Cath and Andrew Fullerton. Real names, real faces, real stories. Sparrow already has Tom and Anna’s founding story. Every location page and care type page should feature real carer profiles with photos and first-person quotes.</p>
+<p><strong>5. Pricing transparency is a competitive weapon.</strong> Only Elder publishes pricing. The “how much does home care cost” keyword cluster is the highest-volume in the entire sector (~7,600/mo nationally). Publishing transparent pricing guidance — even indicative ranges — would capture high-intent searches and differentiate Sparrow from every local competitor.</p>
+<p><strong>6. The 0191 number matters.</strong> Trinity Homecare’s London 0207 number is a cautionary tale. A local phone number is a trust signal that the national brands either have (Helping Hands, Home Instead, Bluebird) or fatally lack (Trinity, Elder). Sparrow should ensure a local number is prominent on every page.</p>
+<p><strong>7. Specific content gaps Sparrow can exploit:</strong></p>
+<ul>
+<li><strong>Street-level local detail</strong> — name specific streets, GP surgeries, hospitals, community centres in each location page (Trinity does this at surface level; nobody does it authentically)</li>
+<li><strong>FAQ content on location pages</strong> — only Elder has FAQ content; FAQ schema markup on every location page is a quick win</li>
+<li><strong>Postcode coverage</strong> — only Home Instead lists postcodes; a comprehensive postcode-coverage page or map is a low-effort, high-impact SEO opportunity</li>
+<li><strong>Neighbourhood sub-pages</strong> — Bluebird’s Gosforth &amp; Jesmond page and Trinity’s town pages show this works; Sparrow should build pages for key Newcastle areas as it expands</li>
+<li><strong>Local blog content</strong> — only Bluebird has a “Local Insights” hub; Sparrow’s blog should feature genuinely local care content about Northumberland communities</li>
+</ul>
+<p><strong>8. Link building opportunities:</strong></p>
+<ul>
+<li><strong>CQC and homecare.co.uk listings</strong> — every Tier 1 competitor is listed on these directories. Sparrow should be too (Phase 3, Month 4).</li>
+<li><strong>Local directories</strong> — Information Now (Newcastle’s local services directory) lists Home Instead and Bluebird Care but not Sparrow. This is a priority listing.</li>
+<li><strong>NHS and local authority sites</strong> — some competitors appear in local authority care provider lists. Sparrow should register with Northumberland County Council and Newcastle City Council provider directories.</li>
+<li><strong>Care sector partnerships</strong> — the industry body NACAS (already identified as a Tier 2 keyword competitor) could be a backlink source through membership or partnership.</li>
+</ul>
+<hr />
+<h2 id="appendix-existing-page-titles-meta-descriptions-current-vs-recommended"><span class="section-num" style="background:#5a6577">A</span> Appendix: Existing Page Titles &amp; Meta Descriptions — Current vs Recommended</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Page</th>
+<th>Current Title</th>
+<th>Recommended Title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage</td>
+<td>Sparrow Self-Employed Carers</td>
+<td>Independent Carers in Northumberland, Tyneside &amp; Cumbria | Sparrow</td>
+</tr>
+<tr>
+<td>Find Care</td>
+<td>Find your ideal Sparrow carer</td>
+<td>Find a Self-Employed Carer Near You | Sparrow Carers</td>
+</tr>
+<tr>
+<td>Become a Carer</td>
+<td>Become a Sparrow Self Employed Carer</td>
+<td>Self-Employed Carer Jobs in Northumberland &amp; Tyneside | Sparrow</td>
+</tr>
+<tr>
+<td>About Us</td>
+<td>About Sparrow Carers in Northumberland</td>
+<td>About Sparrow — Independent Home Care in Northumberland</td>
+</tr>
+<tr>
+<td>FAQs</td>
+<td>Frequently Asked Questions</td>
+<td>FAQs — Independent Home Care &amp; Self-Employed Carers | Sparrow</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td>Sparrow Carers Blog</td>
+<td>Home Care &amp; Self-Employed Carer Insights | Sparrow Blog</td>
+</tr>
+<tr>
+<td>Choosing Your Carer</td>
+<td>Choosing your carer | Sparrow Self-Employed Carers</td>
+<td>How to Choose Your Carer | Sparrow Self-Employed Carers</td>
+</tr>
+<tr>
+<td>How Do Sparrow Choose</td>
+<td>How Do Sparrow Choose Their Carers? | Sparrow Self-Employed Carers</td>
+<td>How Sparrow Selects Outstanding Carers | Our Vetting Process</td>
+</tr>
+</tbody>
+</table>
+
+<div class="report-footer">
+  <p>Sparrow Self-Employed Carers &mdash; Website Audit &amp; SEO Strategy &mdash; February 2026</p>
+  <p>Prepared by Paul Clarke</p>
+</div>
+</body>
+</html>
